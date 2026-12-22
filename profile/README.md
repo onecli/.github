@@ -10,8 +10,8 @@
 **OneCLI is an open-source vault for the keys your AI agents use.** Your agent calls GitHub, Stripe or OpenAI as usual. The OneCLI gateway attaches the key on the way out, so the agent never holds it.
 
 <p align="center">
-  <a href="https://github.com/onecli/onecli#quick-start"><img alt="Quick start" src="/profile/nav/start.png" height="42"></a>
-  <a href="https://onecli.sh"><img alt="Website" src="/profile/nav/website.png" height="42"></a>
-  <a href="https://onecli.sh/docs"><img alt="Docs" src="/profile/nav/docs.png" height="42"></a>
-  <a href="https://discord.gg/PSztzsQB3g"><img alt="Discord" src="/profile/nav/discord.png" height="42"></a>
+  <a href="https://github.com/onecli/onecli#quick-start"><img alt="Quick start" src="/profile/nav/start.svg" height="42"></a>
+  <a href="https://onecli.sh"><img alt="Website" src="/profile/nav/website.svg" height="42"></a>
+  <a href="https://onecli.sh/docs"><img alt="Docs" src="/profile/nav/docs.svg" height="42"></a>
+  <a href="https://discord.gg/PSztzsQB3g"><img alt="Discord" src="/profile/nav/discord.svg" height="42"></a>
 </p>
